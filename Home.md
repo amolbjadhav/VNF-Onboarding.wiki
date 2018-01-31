@@ -1,1 +1,1 @@
-Welcome to the VNF-Onboarding wiki!!
+Welcome to the VNF-Onboarding wiki!
